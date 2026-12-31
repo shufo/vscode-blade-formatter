@@ -8,7 +8,7 @@ const ajv = new Ajv();
 export type WrapAttributes =
 	| "auto"
 	| "force"
-	| "force-aligned "
+	| "force-aligned"
 	| "force-expand-multiline"
 	| "aligned-multiple"
 	| "preserve"
@@ -53,7 +53,7 @@ export function readRuntimeConfig(filePath: string): RuntimeConfig | undefined {
 				enum: [
 					"auto",
 					"force",
-					"force-aligned ",
+					"force-aligned",
 					"force-expand-multiline",
 					"aligned-multiple",
 					"preserve",
